@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "sensai-recorder",
+  "version": "${version}",
+  "name": "Sensai Recorder",
+  "description": "Frame-by-frame fixed-delta recorder for smooth offline rendering.",
+  "authors": ["SensaiXD"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.sensai.recorder.SensaiRecorderClient"
+    ]
+  },
+  "mixins": [
+    "sensai-recorder.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "fabric-api": "*"
+  }
+}
